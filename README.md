@@ -2,7 +2,9 @@
 
 **AI가 혼자 사는 어르신께 매일 안부 전화를 걸고, 보호자에게는 평소와 달라진 점을 알려 주는 서비스입니다.**
 
-팀 공명 · [소개 페이지](https://poro832.github.io/Neulbom/)
+팀 공명 · [소개 페이지](https://poro832.github.io/Neulbom/) · [시연 영상](https://youtu.be/PaxMyy-Oqsw)
+
+<a href="https://youtu.be/PaxMyy-Oqsw"><img src="https://img.youtube.com/vi/PaxMyy-Oqsw/maxresdefault.jpg" alt="늘봄 시연 영상 (YouTube, 3분 23초)" width="640"></a>
 
 ## 맡은 부분
 
